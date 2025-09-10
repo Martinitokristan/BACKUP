@@ -8,8 +8,13 @@
     <title>Laravel + React</title>
 </head>
 <body>
-    <h2 style= "text-align:center;">Testing ra tamang explore kay laravel + react</h2>
-    <p style= "text-align:center;">guys help!!</p>
+    <h2 style= "text-align:center; margin-top: 50px;">
+        <strong>Kristan C. Martinito</strong>
+    </h2>
+    <p style= "text-align:center; font-size: 20px;">
+        <strong>guys help!!</strong>
+    </p>
+   
 
     
     <div id="app"></div>
