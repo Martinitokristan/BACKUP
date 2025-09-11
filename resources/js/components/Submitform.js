@@ -20,6 +20,11 @@ const SubmitForm = () => {
         }));
     };
 
+    
+    const navigateToProfiles = () => {
+        window.location.href = '/profilelist';
+    };
+
     // Handle form submit
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -27,7 +32,7 @@ const SubmitForm = () => {
         setMessage("");
 
         try {
-            await axios.post("/api/register", formData, {
+            await axios.post("/api/submit", formData, {
                 headers: {
                     "X-CSRF-TOKEN": document.querySelector(
                         'meta[name="csrf-token"]'
@@ -60,54 +65,68 @@ const SubmitForm = () => {
     };
 
     return (
-        <div className="form-container">
-            <h2>Add New Profile</h2>
+        <div>
+            
+            <button 
+                type="button" 
+                className="view-profiles-btn-header"
+                onClick={navigateToProfiles}
+            >
+                View All Profiles
+            </button>
+            
+            <div className="form-container">
+                <h2>Add New Profile</h2>
 
-            {message && (
-                <p
-                    className={`message ${
-                        message.includes("✅") ? "success" : "error"
-                    }`}
-                >
-                    {message}
-                </p>
-            )}
+                {message && (
+                    <p
+                        className={`message ${
+                            message.includes("✅") ? "success" : "error"
+                        }`}
+                    >
+                        {message}
+                    </p>
+                )}
 
-            <form onSubmit={handleSubmit}>
-                <label>First Name</label>
-                <input
-                    type="text"
-                    name="fname"
-                    value={formData.fname}
-                    onChange={handleChange}
-                    placeholder="Enter your first name"
-                    required
-                />
+                <form onSubmit={handleSubmit}>
+                    <label>First Name</label>
+                    <input
+                        type="text"
+                        name="fname"
+                        value={formData.fname}
+                        onChange={handleChange}
+                        placeholder="Enter your first name"
+                        required
+                    />
 
-                <label>Last Name</label>
-                <input
-                    type="text"
-                    name="lname"
-                    value={formData.lname}
-                    onChange={handleChange}
-                    placeholder="Enter your last name"
-                    required
-                />
+                    <label>Last Name</label>
+                    <input
+                        type="text"
+                        name="lname"
+                        value={formData.lname}
+                        onChange={handleChange}
+                        placeholder="Enter your last name"
+                        required
+                    />
 
-                <label>Email</label>
-                <input
-                    type="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    placeholder="Enter your email"
-                    required
-                />
+                    <label>Email</label>
+                    <input
+                        type="email"
+                        name="email"
+                        value={formData.email}
+                        onChange={handleChange}
+                        placeholder="Enter your email"
+                        required
+                    />
 
-                <button type="submit" disabled={loading}>
-                    {loading ? "Submitting..." : "Submit"}
-                </button>
-            </form>
+                    <div className="button-group">
+                        <button type="Add Profile" disabled={loading}>
+                            {loading ? "Adding..." : "Add Profile"}
+                        </button>
+                    </div>
+                    
+                </form>
+            </div>
         </div>
     );
 };

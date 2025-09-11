@@ -7,7 +7,6 @@
   padding: 20px;
   border-style: groove;
   
-
   h2 {
     text-align: center;
     margin-bottom: 20px;
@@ -38,7 +37,7 @@
     font-weight: bold;
   }
 
-  /* Inputs */
+  // Inputs 
   input {
     width: 100%;
     padding: 12px;
@@ -55,13 +54,11 @@
       color: #888;
     }
 
-    
     &:focus::placeholder {
       color: rgb(219, 218, 218);
-        font-size: 18px;
+      font-size: 18px;
     }
 
-    
     &:focus {
       outline: none;
       border-color: #b6b9bd;
@@ -69,26 +66,70 @@
     }
   }
 
-  /* Button */
-  button {
-    width: 50%;
-    padding: 10px;
-    margin-left: 95px;
-    background: #007bff;
-    color: #fff;
-    border: none;
-    border-radius: 8px;
-    font-size: 18px;
-    cursor: pointer;
-    transition: background 0.3s;
+  /* Button Group */
+  .button-group {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin-top: 20px;
 
-    &:disabled {
-      background: #0056b3;
-      cursor: not-allowed;
-    }
+    button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-align: center;
+      margin: 0;
 
-    &:hover:not(:disabled) {
-      background: #0056b3;
+      &:first-child {
+        background: #007bff;
+        color: #fff;
+
+        &:hover:not(:disabled) {
+          background: #0056b3;
+        }
+
+        &:disabled {
+          background: #6c757d;
+          cursor: not-allowed;
+        }
+      }
+
+      &.view-profiles-btn {
+        background: #6c757d;
+        color: white;
+
+        &:hover {
+          background: #5a6268;
+        }
+      }
     }
   }
+}
+
+
+.view-profiles-btn-header {
+    background-color: #2447e7;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    margin-left: 5px;
+    
+    &:hover {
+        background-color: #3367d6;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        transform: translateY(-1px);
+    }
+    
+   
 }

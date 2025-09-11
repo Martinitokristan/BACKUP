@@ -20,7 +20,14 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 });
 
 // this route for profile submission
-Route::post('/register', [ProfileController::class, 'store']);
+Route::post('/submit', [ProfileController::class, 'store']);
+
+Route::get('/profilelist', [ProfileController::class, 'index']);
+
+Route::fallback(function () {
+    return response()->json(['message' => 'Not Found'], 404);
+});
+
 
 // Remove the profiles index route since we don't want to list profiles
-// Route::get('/profiles', [ProfileController::class, 'index']);
+ //Route::get('/profilelist', [ProfileController::class, 'index']);

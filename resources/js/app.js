@@ -1,14 +1,29 @@
-require("./bootstrap");
 
-import React from "react";
-import ReactDOM from "react-dom";
-import Submitform from "./components/Submitform"; // adjust path if needed
+require('./bootstrap');
 
-if (document.getElementById("app")) {
+
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+import SubmitForm from './components/Submitform';
+import ProfileList from './components/profilelist';
+
+// Render SubmitForm 
+if (document.getElementById('app')) {
     ReactDOM.render(
         <React.StrictMode>
-            <Submitform />
+            <SubmitForm />
         </React.StrictMode>,
-        document.getElementById("app")
+        document.getElementById('app')
+    );
+}
+
+// Render ProfileList 
+if (document.getElementById('profile-root')) {
+    ReactDOM.render(
+        <React.StrictMode>
+            <ProfileList />
+        </React.StrictMode>,
+        document.getElementById('profile-root')
     );
 }

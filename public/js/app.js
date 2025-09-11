@@ -9570,7 +9570,34 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".form-container {\n  max-width: 400px;\n  margin: 30px auto;\n  border-radius: 20px;\n  margin-top: 150px;\n  font-family: Arial, sans-serif;\n  padding: 20px;\n  border-style: groove;\n}\n.form-container h2 {\n  text-align: center;\n  margin-bottom: 20px;\n}\n.form-container .message {\n  padding: 10px;\n  border-radius: 5px;\n  text-align: center;\n  margin-bottom: 15px;\n}\n.form-container .message.success {\n  background: #d4edda;\n  color: #1cad14;\n  border: 1px solid #c3e6cb;\n}\n.form-container .message.error {\n  background: #f8d7da;\n  color: #721c24;\n  border: 1px solid #f5c6cb;\n}\n.form-container label {\n  display: block;\n  margin-top: 10px;\n  font-weight: bold;\n}\n.form-container {\n  /* Inputs */\n}\n.form-container input {\n  width: 100%;\n  padding: 12px;\n  margin: 5px 0 15px 0;\n  border-radius: 8px;\n  border: 1px solid #c2bebe;\n  box-sizing: border-box;\n  border-style: groove;\n  font-size: 18px;\n}\n.form-container input::-moz-placeholder {\n  font-size: 18px;\n  color: #888;\n}\n.form-container input::placeholder {\n  font-size: 18px;\n  color: #888;\n}\n.form-container input:focus::-moz-placeholder {\n  color: rgb(219, 218, 218);\n  font-size: 18px;\n}\n.form-container input:focus::placeholder {\n  color: rgb(219, 218, 218);\n  font-size: 18px;\n}\n.form-container input:focus {\n  outline: none;\n  border-color: #b6b9bd;\n  box-shadow: 0 0 4px rgba(204, 211, 218, 0.5);\n}\n.form-container {\n  /* Button */\n}\n.form-container button {\n  width: 50%;\n  padding: 10px;\n  margin-left: 95px;\n  background: #007bff;\n  color: #fff;\n  border: none;\n  border-radius: 8px;\n  font-size: 18px;\n  cursor: pointer;\n  transition: background 0.3s;\n}\n.form-container button:disabled {\n  background: #0056b3;\n  cursor: not-allowed;\n}\n.form-container button:hover:not(:disabled) {\n  background: #0056b3;\n}", "",{"version":3,"sources":["webpack://./resources/sass/Submitform.scss"],"names":[],"mappings":"AAAA;EACE,gBAAA;EACA,iBAAA;EACA,mBAAA;EACA,iBAAA;EACA,8BAAA;EACA,aAAA;EACA,oBAAA;AACF;AAEE;EACE,kBAAA;EACA,mBAAA;AAAJ;AAGE;EACE,aAAA;EACA,kBAAA;EACA,kBAAA;EACA,mBAAA;AADJ;AAGI;EACE,mBAAA;EACA,cAAA;EACA,yBAAA;AADN;AAII;EACE,mBAAA;EACA,cAAA;EACA,yBAAA;AAFN;AAME;EACE,cAAA;EACA,gBAAA;EACA,iBAAA;AAJJ;AAjCA;EAwCE,WAAA;AAJF;AAKE;EACE,WAAA;EACA,aAAA;EACA,oBAAA;EACA,kBAAA;EACA,yBAAA;EACA,sBAAA;EACA,oBAAA;EACA,eAAA;AAHJ;AAMI;EACE,eAAA;EACA,WAAA;AAJN;AAEI;EACE,eAAA;EACA,WAAA;AAJN;AAQI;EACE,yBAAA;EACE,eAAA;AANR;AAII;EACE,yBAAA;EACE,eAAA;AANR;AAUI;EACE,aAAA;EACA,qBAAA;EACA,4CAAA;AARN;AA3DA;EAuEE,WAAA;AATF;AAUE;EACE,UAAA;EACA,aAAA;EACA,iBAAA;EACA,mBAAA;EACA,WAAA;EACA,YAAA;EACA,kBAAA;EACA,eAAA;EACA,eAAA;EACA,2BAAA;AARJ;AAUI;EACE,mBAAA;EACA,mBAAA;AARN;AAWI;EACE,mBAAA;AATN","sourcesContent":[".form-container {\r\n  max-width: 400px;\r\n  margin: 30px auto;\r\n  border-radius: 20px;\r\n  margin-top: 150px;\r\n  font-family: Arial, sans-serif;\r\n  padding: 20px;\r\n  border-style: groove;\r\n  \r\n\r\n  h2 {\r\n    text-align: center;\r\n    margin-bottom: 20px;\r\n  }\r\n\r\n  .message {\r\n    padding: 10px;\r\n    border-radius: 5px;\r\n    text-align: center;\r\n    margin-bottom: 15px;\r\n\r\n    &.success {\r\n      background: #d4edda;\r\n      color: #1cad14;\r\n      border: 1px solid #c3e6cb;\r\n    }\r\n\r\n    &.error {\r\n      background: #f8d7da;\r\n      color: #721c24;\r\n      border: 1px solid #f5c6cb;\r\n    }\r\n  }\r\n\r\n  label {\r\n    display: block;\r\n    margin-top: 10px;\r\n    font-weight: bold;\r\n  }\r\n\r\n  /* Inputs */\r\n  input {\r\n    width: 100%;\r\n    padding: 12px;\r\n    margin: 5px 0 15px 0;\r\n    border-radius: 8px;\r\n    border: 1px solid #c2bebe;\r\n    box-sizing: border-box;\r\n    border-style: groove;\r\n    font-size: 18px;\r\n\r\n    // default placeholder \r\n    &::placeholder {\r\n      font-size: 18px;\r\n      color: #888;\r\n    }\r\n\r\n    \r\n    &:focus::placeholder {\r\n      color: rgb(219, 218, 218);\r\n        font-size: 18px;\r\n    }\r\n\r\n    \r\n    &:focus {\r\n      outline: none;\r\n      border-color: #b6b9bd;\r\n      box-shadow: 0 0 4px rgba(204, 211, 218, 0.5);\r\n    }\r\n  }\r\n\r\n  /* Button */\r\n  button {\r\n    width: 50%;\r\n    padding: 10px;\r\n    margin-left: 95px;\r\n    background: #007bff;\r\n    color: #fff;\r\n    border: none;\r\n    border-radius: 8px;\r\n    font-size: 18px;\r\n    cursor: pointer;\r\n    transition: background 0.3s;\r\n\r\n    &:disabled {\r\n      background: #0056b3;\r\n      cursor: not-allowed;\r\n    }\r\n\r\n    &:hover:not(:disabled) {\r\n      background: #0056b3;\r\n    }\r\n  }\r\n}\r\n"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.id, ".form-container {\n  max-width: 400px;\n  margin: 30px auto;\n  border-radius: 20px;\n  margin-top: 150px;\n  font-family: Arial, sans-serif;\n  padding: 20px;\n  border-style: groove;\n}\n.form-container h2 {\n  text-align: center;\n  margin-bottom: 20px;\n}\n.form-container .message {\n  padding: 10px;\n  border-radius: 5px;\n  text-align: center;\n  margin-bottom: 15px;\n}\n.form-container .message.success {\n  background: #d4edda;\n  color: #1cad14;\n  border: 1px solid #c3e6cb;\n}\n.form-container .message.error {\n  background: #f8d7da;\n  color: #721c24;\n  border: 1px solid #f5c6cb;\n}\n.form-container label {\n  display: block;\n  margin-top: 10px;\n  font-weight: bold;\n}\n.form-container input {\n  width: 100%;\n  padding: 12px;\n  margin: 5px 0 15px 0;\n  border-radius: 8px;\n  border: 1px solid #c2bebe;\n  box-sizing: border-box;\n  border-style: groove;\n  font-size: 18px;\n}\n.form-container input::-moz-placeholder {\n  font-size: 18px;\n  color: #888;\n}\n.form-container input::placeholder {\n  font-size: 18px;\n  color: #888;\n}\n.form-container input:focus::-moz-placeholder {\n  color: rgb(219, 218, 218);\n  font-size: 18px;\n}\n.form-container input:focus::placeholder {\n  color: rgb(219, 218, 218);\n  font-size: 18px;\n}\n.form-container input:focus {\n  outline: none;\n  border-color: #b6b9bd;\n  box-shadow: 0 0 4px rgba(204, 211, 218, 0.5);\n}\n.form-container {\n  /* Button Group */\n}\n.form-container .button-group {\n  display: flex;\n  gap: 10px;\n  justify-content: space-between;\n  margin-top: 20px;\n}\n.form-container .button-group button {\n  flex: 1;\n  padding: 10px;\n  border: none;\n  border-radius: 8px;\n  font-size: 18px;\n  cursor: pointer;\n  transition: all 0.3s;\n  text-align: center;\n  margin: 0;\n}\n.form-container .button-group button:first-child {\n  background: #007bff;\n  color: #fff;\n}\n.form-container .button-group button:first-child:hover:not(:disabled) {\n  background: #0056b3;\n}\n.form-container .button-group button:first-child:disabled {\n  background: #6c757d;\n  cursor: not-allowed;\n}\n.form-container .button-group button.view-profiles-btn {\n  background: #6c757d;\n  color: white;\n}\n.form-container .button-group button.view-profiles-btn:hover {\n  background: #5a6268;\n}\n\n.view-profiles-btn-header {\n  background-color: #2447e7;\n  color: white;\n  border: none;\n  border-radius: 15px;\n  padding: 12px 24px;\n  font-size: 18px;\n  font-weight: 500;\n  cursor: pointer;\n  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);\n  transition: all 0.3s ease;\n  margin-top: 10px;\n  margin-left: 5px;\n}\n.view-profiles-btn-header:hover {\n  background-color: #3367d6;\n  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);\n  transform: translateY(-1px);\n}", "",{"version":3,"sources":["webpack://./resources/sass/Submitform.scss"],"names":[],"mappings":"AAAA;EACE,gBAAA;EACA,iBAAA;EACA,mBAAA;EACA,iBAAA;EACA,8BAAA;EACA,aAAA;EACA,oBAAA;AACF;AACE;EACE,kBAAA;EACA,mBAAA;AACJ;AAEE;EACE,aAAA;EACA,kBAAA;EACA,kBAAA;EACA,mBAAA;AAAJ;AAEI;EACE,mBAAA;EACA,cAAA;EACA,yBAAA;AAAN;AAGI;EACE,mBAAA;EACA,cAAA;EACA,yBAAA;AADN;AAKE;EACE,cAAA;EACA,gBAAA;EACA,iBAAA;AAHJ;AAOE;EACE,WAAA;EACA,aAAA;EACA,oBAAA;EACA,kBAAA;EACA,yBAAA;EACA,sBAAA;EACA,oBAAA;EACA,eAAA;AALJ;AAQI;EACE,eAAA;EACA,WAAA;AANN;AAII;EACE,eAAA;EACA,WAAA;AANN;AASI;EACE,yBAAA;EACA,eAAA;AAPN;AAKI;EACE,yBAAA;EACA,eAAA;AAPN;AAUI;EACE,aAAA;EACA,qBAAA;EACA,4CAAA;AARN;AAxDA;EAoEE,iBAAA;AATF;AAUE;EACE,aAAA;EACA,SAAA;EACA,8BAAA;EACA,gBAAA;AARJ;AAUI;EACE,OAAA;EACA,aAAA;EACA,YAAA;EACA,kBAAA;EACA,eAAA;EACA,eAAA;EACA,oBAAA;EACA,kBAAA;EACA,SAAA;AARN;AAUM;EACE,mBAAA;EACA,WAAA;AARR;AAUQ;EACE,mBAAA;AARV;AAWQ;EACE,mBAAA;EACA,mBAAA;AATV;AAaM;EACE,mBAAA;EACA,YAAA;AAXR;AAaQ;EACE,mBAAA;AAXV;;AAmBA;EACI,yBAAA;EACA,YAAA;EACA,YAAA;EACA,mBAAA;EACA,kBAAA;EACA,eAAA;EACA,gBAAA;EACA,eAAA;EACA,wCAAA;EACA,yBAAA;EACA,gBAAA;EACA,gBAAA;AAhBJ;AAkBI;EACI,yBAAA;EACA,wCAAA;EACA,2BAAA;AAhBR","sourcesContent":[".form-container {\r\n  max-width: 400px;\r\n  margin: 30px auto;\r\n  border-radius: 20px;\r\n  margin-top: 150px;\r\n  font-family: Arial, sans-serif;\r\n  padding: 20px;\r\n  border-style: groove;\r\n  \r\n  h2 {\r\n    text-align: center;\r\n    margin-bottom: 20px;\r\n  }\r\n\r\n  .message {\r\n    padding: 10px;\r\n    border-radius: 5px;\r\n    text-align: center;\r\n    margin-bottom: 15px;\r\n\r\n    &.success {\r\n      background: #d4edda;\r\n      color: #1cad14;\r\n      border: 1px solid #c3e6cb;\r\n    }\r\n\r\n    &.error {\r\n      background: #f8d7da;\r\n      color: #721c24;\r\n      border: 1px solid #f5c6cb;\r\n    }\r\n  }\r\n\r\n  label {\r\n    display: block;\r\n    margin-top: 10px;\r\n    font-weight: bold;\r\n  }\r\n\r\n  // Inputs \r\n  input {\r\n    width: 100%;\r\n    padding: 12px;\r\n    margin: 5px 0 15px 0;\r\n    border-radius: 8px;\r\n    border: 1px solid #c2bebe;\r\n    box-sizing: border-box;\r\n    border-style: groove;\r\n    font-size: 18px;\r\n\r\n    // default placeholder \r\n    &::placeholder {\r\n      font-size: 18px;\r\n      color: #888;\r\n    }\r\n\r\n    &:focus::placeholder {\r\n      color: rgb(219, 218, 218);\r\n      font-size: 18px;\r\n    }\r\n\r\n    &:focus {\r\n      outline: none;\r\n      border-color: #b6b9bd;\r\n      box-shadow: 0 0 4px rgba(204, 211, 218, 0.5);\r\n    }\r\n  }\r\n\r\n  /* Button Group */\r\n  .button-group {\r\n    display: flex;\r\n    gap: 10px;\r\n    justify-content: space-between;\r\n    margin-top: 20px;\r\n\r\n    button {\r\n      flex: 1;\r\n      padding: 10px;\r\n      border: none;\r\n      border-radius: 8px;\r\n      font-size: 18px;\r\n      cursor: pointer;\r\n      transition: all 0.3s;\r\n      text-align: center;\r\n      margin: 0;\r\n\r\n      &:first-child {\r\n        background: #007bff;\r\n        color: #fff;\r\n\r\n        &:hover:not(:disabled) {\r\n          background: #0056b3;\r\n        }\r\n\r\n        &:disabled {\r\n          background: #6c757d;\r\n          cursor: not-allowed;\r\n        }\r\n      }\r\n\r\n      &.view-profiles-btn {\r\n        background: #6c757d;\r\n        color: white;\r\n\r\n        &:hover {\r\n          background: #5a6268;\r\n        }\r\n      }\r\n    }\r\n  }\r\n}\r\n\r\n\r\n.view-profiles-btn-header {\r\n    background-color: #2447e7;\r\n    color: white;\r\n    border: none;\r\n    border-radius: 15px;\r\n    padding: 12px 24px;\r\n    font-size: 18px;\r\n    font-weight: 500;\r\n    cursor: pointer;\r\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);\r\n    transition: all 0.3s ease;\r\n    margin-top: 10px;\r\n    margin-left: 5px;\r\n    \r\n    &:hover {\r\n        background-color: #3367d6;\r\n        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);\r\n        transform: translateY(-1px);\r\n    }\r\n    \r\n   \r\n}\r\n"],"sourceRoot":""}]);
+// Exports
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
+
+
+/***/ }),
+
+/***/ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/profilelist.scss":
+/*!*******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/profilelist.scss ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************/
+/***/ ((module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../node_modules/css-loader/dist/runtime/cssWithMappingToString.js */ "./node_modules/css-loader/dist/runtime/cssWithMappingToString.js");
+/* harmony import */ var _node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../node_modules/css-loader/dist/runtime/api.js */ "./node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+// Imports
+
+
+var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default()));
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, "@charset \"UTF-8\";\n.profiles-container {\n  padding: 20px 0;\n  color: red;\n}\n.profiles-container .alert {\n  border-radius: 8px;\n  padding: 15px 20px;\n  margin-bottom: 20px;\n}\n.profiles-container .alert.alert-danger {\n  background-color: #f8d7da;\n  border: 1px solid #f5c6cb;\n  color: #721c24;\n}\n.profiles-container h3 {\n  font-size: 2rem;\n  margin-bottom: 15px;\n  font-weight: 600;\n}\n.profiles-container p {\n  font-size: 20px;\n  opacity: 10;\n  margin: 0;\n}\n\n.text {\n  margin: auto;\n  margin-left: 500px;\n  margin-bottom: 50px;\n  font-weight: bold;\n}\n\n.btn-primary {\n  background-color: #2447e7;\n  border-style: groove;\n  margin-top: 20px;\n  font-size: 20px;\n  border-radius: 15px;\n  margin-left: -480px;\n}\n\n.profile-card {\n  background: white;\n  border-radius: 15px;\n  padding: 25px;\n  margin-bottom: 25px;\n  border: 1px groove #f0f0f0;\n  position: relative;\n  overflow: hidden;\n  box-shadow: 0 2px 4px rgba(67, 59, 59, 0.1);\n}\n\n.profile-header {\n  margin-bottom: 20px;\n  padding-bottom: 15px;\n  border-bottom: 2px solid #f8f9fa;\n}\n.profile-header .profile-name {\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #2c3e50;\n  margin: 0;\n  letter-spacing: -0.5px;\n}\n.profile-header .profile-name:hover {\n  color: #667eea;\n  transition: color 0.3s ease;\n}\n\n.profile-email {\n  font-size: 1rem;\n  color: #6c757d;\n  margin-bottom: 15px;\n  padding: 8px 12px;\n  background: #f8f9fa;\n  border-radius: 8px;\n  border-color: gray;\n  font-weight: 500;\n}\n.profile-email::before {\n  content: \"✉ \";\n  margin-right: 5px;\n}\n\n.profile-date {\n  font-size: 0.9rem;\n  color: #95a5a6;\n  margin: 0;\n  display: flex;\n  align-items: center;\n}\n.profile-date::before {\n  content: \"📅 \";\n  margin-right: 5px;\n}\n\n@media (max-width: 768px) {\n  .profiles-container {\n    padding: 10px 0;\n  }\n  .profile-card {\n    padding: 20px;\n    margin-bottom: 20px;\n  }\n  .profile-card .profile-header .profile-name {\n    font-size: 20px;\n  }\n  .no-profiles {\n    padding: 40px 15px;\n  }\n  .no-profiles h3 {\n    font-size: 1.5rem;\n  }\n  .no-profiles p {\n    font-size: 1rem;\n  }\n}\n.profile-loading {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 40px;\n}\n.profile-loading .spinner {\n  width: 40px;\n  height: 40px;\n  border: 4px solid #f3f3f3;\n  border-top: 4px solid #667eea;\n  border-radius: 50%;\n  animation: spin 1s linear infinite;\n}\n\n@keyframes spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}", "",{"version":3,"sources":["webpack://./resources/sass/profilelist.scss"],"names":[],"mappings":"AAAA,gBAAgB;AAChB;EACI,eAAA;EACA,UAAA;AACJ;AACI;EACI,kBAAA;EACA,kBAAA;EACA,mBAAA;AACR;AACQ;EACI,yBAAA;EACA,yBAAA;EACA,cAAA;AACZ;AAKQ;EACI,eAAA;EACA,mBAAA;EACA,gBAAA;AAHZ;AAMQ;EACI,eAAA;EACA,WAAA;EACA,SAAA;AAJZ;;AAQA;EACI,YAAA;EACA,kBAAA;EACA,mBAAA;EACA,iBAAA;AALJ;;AAQA;EAEI,yBAAA;EACA,oBAAA;EACA,gBAAA;EACA,eAAA;EACA,mBAAA;EACA,mBAAA;AANJ;;AAWA;EACI,iBAAA;EACA,mBAAA;EACA,aAAA;EACA,mBAAA;EACA,0BAAA;EACA,kBAAA;EACA,gBAAA;EACA,2CAAA;AARJ;;AAgBA;EACI,mBAAA;EACA,oBAAA;EACA,gCAAA;AAbJ;AAeI;EACI,iBAAA;EACA,gBAAA;EACA,cAAA;EACA,SAAA;EACA,sBAAA;AAbR;AAeQ;EACI,cAAA;EACA,2BAAA;AAbZ;;AAmBA;EACI,eAAA;EACA,cAAA;EACA,mBAAA;EACA,iBAAA;EACA,mBAAA;EACA,kBAAA;EACA,kBAAA;EACA,gBAAA;AAhBJ;AAkBI;EACI,aAAA;EACA,iBAAA;AAhBR;;AAqBA;EACI,iBAAA;EACA,cAAA;EACA,SAAA;EACA,aAAA;EACA,mBAAA;AAlBJ;AAoBI;EACI,cAAA;EACA,iBAAA;AAlBR;;AAuBA;EACI;IACI,eAAA;EApBN;EAuBE;IACI,aAAA;IACA,mBAAA;EArBN;EAuBM;IACI,eAAA;EArBV;EAyBE;IACI,kBAAA;EAvBN;EAyBM;IACI,iBAAA;EAvBV;EA0BM;IACI,eAAA;EAxBV;AACF;AA6BA;EACI,aAAA;EACA,uBAAA;EACA,mBAAA;EACA,aAAA;AA3BJ;AA6BI;EACI,WAAA;EACA,YAAA;EACA,yBAAA;EACA,6BAAA;EACA,kBAAA;EACA,kCAAA;AA3BR;;AA+BA;EACI;IAAK,uBAAA;EA3BP;EA4BE;IAAO,yBAAA;EAzBT;AACF","sourcesContent":["// ProfileList Container\r\n.profiles-container {\r\n    padding: 20px 0;\r\n    color: red;\r\n    \r\n    .alert {\r\n        border-radius: 8px;\r\n        padding: 15px 20px;\r\n        margin-bottom: 20px;\r\n        \r\n        &.alert-danger {\r\n            background-color: #f8d7da;\r\n            border: 1px solid #f5c6cb;\r\n            color: #721c24;\r\n        }\r\n    }\r\n    \r\n    \r\n        \r\n        h3 {\r\n            font-size: 2rem;\r\n            margin-bottom: 15px;\r\n            font-weight: 600;\r\n        }\r\n        \r\n        p {\r\n            font-size: 20px;\r\n            opacity: 10;\r\n            margin: 0;\r\n        }\r\n    }\r\n\r\n.text {\r\n    margin: auto;\r\n    margin-left: 500px;\r\n    margin-bottom: 50px;\r\n    font-weight: bold;\r\n}\r\n\r\n.btn-primary {\r\n\r\n    background-color: #2447e7;\r\n    border-style: groove;\r\n    margin-top: 20px;\r\n    font-size: 20px;\r\n    border-radius: 15px;\r\n    margin-left: -480px;\r\n\r\n}\r\n\r\n\r\n.profile-card {\r\n    background: white;\r\n    border-radius: 15px;\r\n    padding: 25px;\r\n    margin-bottom: 25px;\r\n    border: 1px groove #f0f0f0;\r\n    position: relative;\r\n    overflow: hidden;\r\n    box-shadow: 0 2px 4px rgba(67, 59, 59, 0.1);\r\n    \r\n    }\r\n    \r\n    \r\n\r\n\r\n\r\n.profile-header {\r\n    margin-bottom: 20px;\r\n    padding-bottom: 15px;\r\n    border-bottom: 2px solid #f8f9fa;\r\n    \r\n    .profile-name {\r\n        font-size: 1.5rem;\r\n        font-weight: 700;\r\n        color: #2c3e50;\r\n        margin: 0;\r\n        letter-spacing: -0.5px;\r\n        \r\n        &:hover {\r\n            color: #667eea;\r\n            transition: color 0.3s ease;\r\n        }\r\n    }\r\n}\r\n\r\n\r\n.profile-email {\r\n    font-size: 1rem;\r\n    color: #6c757d;\r\n    margin-bottom: 15px;\r\n    padding: 8px 12px;\r\n    background: #f8f9fa;\r\n    border-radius: 8px;\r\n    border-color:gray;\r\n    font-weight: 500;\r\n    \r\n    &::before {\r\n        content: '✉ ';\r\n        margin-right: 5px;\r\n    }\r\n}\r\n\r\n\r\n.profile-date {\r\n    font-size: 0.9rem;\r\n    color: #95a5a6;\r\n    margin: 0;\r\n    display: flex;\r\n    align-items: center;\r\n    \r\n    &::before {\r\n        content: '📅 ';\r\n        margin-right: 5px;\r\n    }\r\n}\r\n\r\n// Responsive Design\r\n@media (max-width: 768px) {\r\n    .profiles-container {\r\n        padding: 10px 0;\r\n    }\r\n    \r\n    .profile-card {\r\n        padding: 20px;\r\n        margin-bottom: 20px;\r\n        \r\n        .profile-header .profile-name {\r\n            font-size: 20px;\r\n        }\r\n    }\r\n    \r\n    .no-profiles {\r\n        padding: 40px 15px;\r\n        \r\n        h3 {\r\n            font-size: 1.5rem;\r\n        }\r\n        \r\n        p {\r\n            font-size: 1rem;\r\n        }\r\n    }\r\n}\r\n\r\n\r\n.profile-loading {\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;\r\n    padding: 40px;\r\n    \r\n    .spinner {\r\n        width: 40px;\r\n        height: 40px;\r\n        border: 4px solid #f3f3f3;\r\n        border-top: 4px solid #667eea;\r\n        border-radius: 50%;\r\n        animation: spin 1s linear infinite;\r\n    }\r\n}\r\n\r\n@keyframes spin {\r\n    0% { transform: rotate(0deg); }\r\n    100% { transform: rotate(360deg); }\r\n}"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -58477,16 +58504,27 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react-dom */ "./node_modules/react-dom/index.js");
 /* harmony import */ var _components_Submitform__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./components/Submitform */ "./resources/js/components/Submitform.js");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var _components_profilelist__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./components/profilelist */ "./resources/js/components/profilelist.js");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 __webpack_require__(/*! ./bootstrap */ "./resources/js/bootstrap.js");
 
 
- // adjust path if needed
 
-if (document.getElementById("app")) {
-  react_dom__WEBPACK_IMPORTED_MODULE_1__.render(/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(react__WEBPACK_IMPORTED_MODULE_0__.StrictMode, {
-    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_components_Submitform__WEBPACK_IMPORTED_MODULE_2__["default"], {})
-  }), document.getElementById("app"));
+
+
+// Render SubmitForm 
+
+if (document.getElementById('app')) {
+  react_dom__WEBPACK_IMPORTED_MODULE_1__.render(/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(react__WEBPACK_IMPORTED_MODULE_0__.StrictMode, {
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(_components_Submitform__WEBPACK_IMPORTED_MODULE_2__["default"], {})
+  }), document.getElementById('app'));
+}
+
+// Render ProfileList 
+if (document.getElementById('profile-root')) {
+  react_dom__WEBPACK_IMPORTED_MODULE_1__.render(/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(react__WEBPACK_IMPORTED_MODULE_0__.StrictMode, {
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__.jsx)(_components_profilelist__WEBPACK_IMPORTED_MODULE_3__["default"], {})
+  }), document.getElementById('profile-root'));
 }
 
 /***/ }),
@@ -58593,6 +58631,9 @@ var SubmitForm = function SubmitForm() {
       return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, name, value));
     });
   };
+  var navigateToProfiles = function navigateToProfiles() {
+    window.location.href = '/profilelist';
+  };
 
   // Handle form submit
   var handleSubmit = /*#__PURE__*/function () {
@@ -58606,7 +58647,7 @@ var SubmitForm = function SubmitForm() {
             setMessage("");
             _context.p = 1;
             _context.n = 2;
-            return axios__WEBPACK_IMPORTED_MODULE_1___default().post("/api/register", formData, {
+            return axios__WEBPACK_IMPORTED_MODULE_1___default().post("/api/submit", formData, {
               headers: {
                 "X-CSRF-TOKEN": (_document$querySelect = document.querySelector('meta[name="csrf-token"]')) === null || _document$querySelect === void 0 ? void 0 : _document$querySelect.content,
                 "Content-Type": "application/json",
@@ -58651,50 +58692,172 @@ var SubmitForm = function SubmitForm() {
     };
   }();
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
-    className: "form-container",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("h2", {
-      children: "Add New Profile"
-    }), message && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("p", {
-      className: "message ".concat(message.includes("✅") ? "success" : "error"),
-      children: message
-    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("form", {
-      onSubmit: handleSubmit,
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("label", {
-        children: "First Name"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("input", {
-        type: "text",
-        name: "fname",
-        value: formData.fname,
-        onChange: handleChange,
-        placeholder: "Enter your first name",
-        required: true
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("label", {
-        children: "Last Name"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("input", {
-        type: "text",
-        name: "lname",
-        value: formData.lname,
-        onChange: handleChange,
-        placeholder: "Enter your last name",
-        required: true
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("label", {
-        children: "Email"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("input", {
-        type: "email",
-        name: "email",
-        value: formData.email,
-        onChange: handleChange,
-        placeholder: "Enter your email",
-        required: true
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("button", {
-        type: "submit",
-        disabled: loading,
-        children: loading ? "Submitting..." : "Submit"
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("button", {
+      type: "button",
+      className: "view-profiles-btn-header",
+      onClick: navigateToProfiles,
+      children: "View All Profiles"
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("div", {
+      className: "form-container",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("h2", {
+        children: "Add New Profile"
+      }), message && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("p", {
+        className: "message ".concat(message.includes("✅") ? "success" : "error"),
+        children: message
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("form", {
+        onSubmit: handleSubmit,
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("label", {
+          children: "First Name"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("input", {
+          type: "text",
+          name: "fname",
+          value: formData.fname,
+          onChange: handleChange,
+          placeholder: "Enter your first name",
+          required: true
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("label", {
+          children: "Last Name"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("input", {
+          type: "text",
+          name: "lname",
+          value: formData.lname,
+          onChange: handleChange,
+          placeholder: "Enter your last name",
+          required: true
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("label", {
+          children: "Email"
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("input", {
+          type: "email",
+          name: "email",
+          value: formData.email,
+          onChange: handleChange,
+          placeholder: "Enter your email",
+          required: true
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("div", {
+          className: "button-group",
+          children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("button", {
+            type: "Add Profile",
+            disabled: loading,
+            children: loading ? "Adding..." : "Add Profile"
+          })
+        })]
       })]
     })]
   });
 };
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (SubmitForm);
+
+/***/ }),
+
+/***/ "./resources/js/components/profilelist.js":
+/*!************************************************!*\
+  !*** ./resources/js/components/profilelist.js ***!
+  \************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
+/* harmony import */ var _sass_profilelist_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../sass/profilelist.scss */ "./resources/sass/profilelist.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+
+function ProfileList() {
+  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    _useState2 = _slicedToArray(_useState, 2),
+    profiles = _useState2[0],
+    setProfiles = _useState2[1];
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+    _useState4 = _slicedToArray(_useState3, 2),
+    error = _useState4[0],
+    setError = _useState4[1];
+  var _useState5 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(true),
+    _useState6 = _slicedToArray(_useState5, 2),
+    loading = _useState6[0],
+    setLoading = _useState6[1];
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    fetch('/api/profilelist').then(function (response) {
+      return response.json();
+    }).then(function (data) {
+      setProfiles(data);
+      setLoading(false);
+    })["catch"](function (err) {
+      console.error('Error fetching profiles:', err);
+      setError('Error loading profiles. Please try again later.');
+      setLoading(false);
+    });
+  }, []);
+  if (loading) {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+      className: "text-center p-5",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+        className: "spinner-border text-primary",
+        role: "status",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+          className: "visually-hidden",
+          children: "Loading..."
+        })
+      })
+    });
+  }
+  if (error) {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+      className: "alert alert-danger",
+      role: "alert",
+      children: error
+    });
+  }
+  if (profiles.length === 0) {
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      className: "no-profiles",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("h3", {
+        children: "No profiles found"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+        className: "text-muted",
+        children: "Submit a profile from the home page to see it listed here."
+      })]
+    });
+  }
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+    className: "row profiles-container",
+    children: profiles.map(function (profile) {
+      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+        className: "col-md-6 col-lg-4 mb-4",
+        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+          className: "profile-card",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+            className: "profile-header",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("h3", {
+              className: "profile-name",
+              children: [profile.fname, " ", profile.lname]
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+            className: "profile-email",
+            children: profile.email
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("p", {
+            className: "profile-date",
+            children: ["Created: ", new Date(profile.created_at).toLocaleDateString('en-US', {
+              year: 'numeric',
+              month: 'long',
+              day: 'numeric'
+            })]
+          })]
+        })
+      }, profile.id);
+    })
+  });
+}
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ProfileList);
 
 /***/ }),
 
@@ -58725,6 +58888,36 @@ var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js
 
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_Submitform_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
+
+/***/ }),
+
+/***/ "./resources/sass/profilelist.scss":
+/*!*****************************************!*\
+  !*** ./resources/sass/profilelist.scss ***!
+  \*****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */ var _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_profilelist_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !!../../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!../../node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!../../node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./profilelist.scss */ "./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[7].oneOf[1].use[3]!./resources/sass/profilelist.scss");
+
+            
+
+var options = {};
+
+options.insert = "head";
+options.singleton = false;
+
+var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_profilelist_scss__WEBPACK_IMPORTED_MODULE_1__["default"], options);
+
+
+
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_1_node_modules_postcss_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_7_oneOf_1_use_3_profilelist_scss__WEBPACK_IMPORTED_MODULE_1__["default"].locals || {});
 
 /***/ })
 
