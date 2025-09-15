@@ -14,16 +14,7 @@ use App\Http\Controllers\ProfileController;
 |
 */
 
-
-Route::get('/profilelist', function () {
-    return view('profilelist');
-});
-
-Route::get('/submitform', function () {
-    return view('submitform');
-});
-
-
+// Catch-all route for React Router - serves the main SPA entry point
 Route::get('/{any?}', function () {
-    return view('welcome');
+    return view('submitform');
 })->where('any', '^(?!api).*$');

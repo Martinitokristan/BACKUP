@@ -1,29 +1,25 @@
-
 require('./bootstrap');
-
-
 
 import React from 'react';
 import ReactDOM from 'react-dom';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+
 import SubmitForm from './components/Submitform';
 import ProfileList from './components/profilelist';
+import Navigation from './components/Navigation';
 
-// Render SubmitForm 
-if (document.getElementById('app')) {
-    ReactDOM.render(
-        <React.StrictMode>
-            <SubmitForm />
-        </React.StrictMode>,
-        document.getElementById('app')
-    );
+function App() {
+  return (
+    <Router>
+      <Navigation />
+      <Routes>
+        <Route path="/" element={<SubmitForm />} />
+        <Route path="/profiles" element={<ProfileList />} />
+      </Routes>
+    </Router>
+  );
 }
 
-// Render ProfileList 
-if (document.getElementById('profile-root')) {
-    ReactDOM.render(
-        <React.StrictMode>
-            <ProfileList />
-        </React.StrictMode>,
-        document.getElementById('profile-root')
-    );
+if (document.getElementById('app')) {
+    ReactDOM.render(<App />, document.getElementById('app'));
 }

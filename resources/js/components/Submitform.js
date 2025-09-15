@@ -1,8 +1,10 @@
 import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import "../../sass/Submitform.scss";
 
 const SubmitForm = () => {
+    const navigate = useNavigate();
     const [formData, setFormData] = useState({
         fname: "",
         lname: "",
@@ -18,11 +20,6 @@ const SubmitForm = () => {
             ...prev,
             [name]: value,
         }));
-    };
-
-    
-    const navigateToProfiles = () => {
-        window.location.href = '/profilelist';
     };
 
     // Handle form submit
@@ -66,15 +63,6 @@ const SubmitForm = () => {
 
     return (
         <div>
-            
-            <button 
-                type="button" 
-                className="view-profiles-btn-header"
-                onClick={navigateToProfiles}
-            >
-                View All Profiles
-            </button>
-            
             <div className="form-container">
                 <h2>Add New Profile</h2>
 
@@ -120,7 +108,7 @@ const SubmitForm = () => {
                     />
 
                     <div className="button-group">
-                        <button type="Add Profile" disabled={loading}>
+                        <button type="submit" disabled={loading}>
                             {loading ? "Adding..." : "Add Profile"}
                         </button>
                     </div>
