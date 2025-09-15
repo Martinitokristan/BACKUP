@@ -14,7 +14,7 @@ use App\Http\Controllers\ProfileController;
 |
 */
 
-// Profile list page
+
 Route::get('/profilelist', function () {
     return view('profilelist');
 });
@@ -23,7 +23,7 @@ Route::get('/submitform', function () {
     return view('submitform');
 });
 
-// SPA catch-all route (must be last)
+
 Route::get('/{any?}', function () {
     return view('welcome');
 })->where('any', '^(?!api).*$');

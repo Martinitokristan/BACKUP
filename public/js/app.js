@@ -9597,7 +9597,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_cssWithMappingToString_js__WEBPACK_IMPORTED_MODULE_0___default()));
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, "@charset \"UTF-8\";\n.profiles-container {\n  padding: 20px 0;\n  color: red;\n}\n.profiles-container .alert {\n  border-radius: 8px;\n  padding: 15px 20px;\n  margin-bottom: 20px;\n}\n.profiles-container .alert.alert-danger {\n  background-color: #f8d7da;\n  border: 1px solid #f5c6cb;\n  color: #721c24;\n}\n.profiles-container h3 {\n  font-size: 2rem;\n  margin-bottom: 15px;\n  font-weight: 600;\n}\n.profiles-container p {\n  font-size: 20px;\n  opacity: 10;\n  margin: 0;\n}\n\n.text {\n  margin: auto;\n  margin-left: 500px;\n  margin-bottom: 50px;\n  font-weight: bold;\n}\n\n.btn-primary {\n  background-color: #2447e7;\n  border-style: groove;\n  margin-top: 20px;\n  font-size: 20px;\n  border-radius: 15px;\n  margin-left: -480px;\n}\n\n.profile-card {\n  background: white;\n  border-radius: 15px;\n  padding: 25px;\n  margin-bottom: 25px;\n  border: 1px groove #f0f0f0;\n  position: relative;\n  overflow: hidden;\n  box-shadow: 0 2px 4px rgba(67, 59, 59, 0.1);\n}\n\n.profile-header {\n  margin-bottom: 20px;\n  padding-bottom: 15px;\n  border-bottom: 2px solid #f8f9fa;\n}\n.profile-header .profile-name {\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #2c3e50;\n  margin: 0;\n  letter-spacing: -0.5px;\n}\n.profile-header .profile-name:hover {\n  color: #667eea;\n  transition: color 0.3s ease;\n}\n\n.profile-email {\n  font-size: 1rem;\n  color: #6c757d;\n  margin-bottom: 15px;\n  padding: 8px 12px;\n  background: #f8f9fa;\n  border-radius: 8px;\n  border-color: gray;\n  font-weight: 500;\n}\n.profile-email::before {\n  content: \"✉ \";\n  margin-right: 5px;\n}\n\n.profile-date {\n  font-size: 0.9rem;\n  color: #95a5a6;\n  margin: 0;\n  display: flex;\n  align-items: center;\n}\n.profile-date::before {\n  content: \"📅 \";\n  margin-right: 5px;\n}\n\n@media (max-width: 768px) {\n  .profiles-container {\n    padding: 10px 0;\n  }\n  .profile-card {\n    padding: 20px;\n    margin-bottom: 20px;\n  }\n  .profile-card .profile-header .profile-name {\n    font-size: 20px;\n  }\n  .no-profiles {\n    padding: 40px 15px;\n  }\n  .no-profiles h3 {\n    font-size: 1.5rem;\n  }\n  .no-profiles p {\n    font-size: 1rem;\n  }\n}\n.profile-loading {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 40px;\n}\n.profile-loading .spinner {\n  width: 40px;\n  height: 40px;\n  border: 4px solid #f3f3f3;\n  border-top: 4px solid #667eea;\n  border-radius: 50%;\n  animation: spin 1s linear infinite;\n}\n\n@keyframes spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}", "",{"version":3,"sources":["webpack://./resources/sass/profilelist.scss"],"names":[],"mappings":"AAAA,gBAAgB;AAChB;EACI,eAAA;EACA,UAAA;AACJ;AACI;EACI,kBAAA;EACA,kBAAA;EACA,mBAAA;AACR;AACQ;EACI,yBAAA;EACA,yBAAA;EACA,cAAA;AACZ;AAKQ;EACI,eAAA;EACA,mBAAA;EACA,gBAAA;AAHZ;AAMQ;EACI,eAAA;EACA,WAAA;EACA,SAAA;AAJZ;;AAQA;EACI,YAAA;EACA,kBAAA;EACA,mBAAA;EACA,iBAAA;AALJ;;AAQA;EAEI,yBAAA;EACA,oBAAA;EACA,gBAAA;EACA,eAAA;EACA,mBAAA;EACA,mBAAA;AANJ;;AAWA;EACI,iBAAA;EACA,mBAAA;EACA,aAAA;EACA,mBAAA;EACA,0BAAA;EACA,kBAAA;EACA,gBAAA;EACA,2CAAA;AARJ;;AAgBA;EACI,mBAAA;EACA,oBAAA;EACA,gCAAA;AAbJ;AAeI;EACI,iBAAA;EACA,gBAAA;EACA,cAAA;EACA,SAAA;EACA,sBAAA;AAbR;AAeQ;EACI,cAAA;EACA,2BAAA;AAbZ;;AAmBA;EACI,eAAA;EACA,cAAA;EACA,mBAAA;EACA,iBAAA;EACA,mBAAA;EACA,kBAAA;EACA,kBAAA;EACA,gBAAA;AAhBJ;AAkBI;EACI,aAAA;EACA,iBAAA;AAhBR;;AAqBA;EACI,iBAAA;EACA,cAAA;EACA,SAAA;EACA,aAAA;EACA,mBAAA;AAlBJ;AAoBI;EACI,cAAA;EACA,iBAAA;AAlBR;;AAuBA;EACI;IACI,eAAA;EApBN;EAuBE;IACI,aAAA;IACA,mBAAA;EArBN;EAuBM;IACI,eAAA;EArBV;EAyBE;IACI,kBAAA;EAvBN;EAyBM;IACI,iBAAA;EAvBV;EA0BM;IACI,eAAA;EAxBV;AACF;AA6BA;EACI,aAAA;EACA,uBAAA;EACA,mBAAA;EACA,aAAA;AA3BJ;AA6BI;EACI,WAAA;EACA,YAAA;EACA,yBAAA;EACA,6BAAA;EACA,kBAAA;EACA,kCAAA;AA3BR;;AA+BA;EACI;IAAK,uBAAA;EA3BP;EA4BE;IAAO,yBAAA;EAzBT;AACF","sourcesContent":["// ProfileList Container\r\n.profiles-container {\r\n    padding: 20px 0;\r\n    color: red;\r\n    \r\n    .alert {\r\n        border-radius: 8px;\r\n        padding: 15px 20px;\r\n        margin-bottom: 20px;\r\n        \r\n        &.alert-danger {\r\n            background-color: #f8d7da;\r\n            border: 1px solid #f5c6cb;\r\n            color: #721c24;\r\n        }\r\n    }\r\n    \r\n    \r\n        \r\n        h3 {\r\n            font-size: 2rem;\r\n            margin-bottom: 15px;\r\n            font-weight: 600;\r\n        }\r\n        \r\n        p {\r\n            font-size: 20px;\r\n            opacity: 10;\r\n            margin: 0;\r\n        }\r\n    }\r\n\r\n.text {\r\n    margin: auto;\r\n    margin-left: 500px;\r\n    margin-bottom: 50px;\r\n    font-weight: bold;\r\n}\r\n\r\n.btn-primary {\r\n\r\n    background-color: #2447e7;\r\n    border-style: groove;\r\n    margin-top: 20px;\r\n    font-size: 20px;\r\n    border-radius: 15px;\r\n    margin-left: -480px;\r\n\r\n}\r\n\r\n\r\n.profile-card {\r\n    background: white;\r\n    border-radius: 15px;\r\n    padding: 25px;\r\n    margin-bottom: 25px;\r\n    border: 1px groove #f0f0f0;\r\n    position: relative;\r\n    overflow: hidden;\r\n    box-shadow: 0 2px 4px rgba(67, 59, 59, 0.1);\r\n    \r\n    }\r\n    \r\n    \r\n\r\n\r\n\r\n.profile-header {\r\n    margin-bottom: 20px;\r\n    padding-bottom: 15px;\r\n    border-bottom: 2px solid #f8f9fa;\r\n    \r\n    .profile-name {\r\n        font-size: 1.5rem;\r\n        font-weight: 700;\r\n        color: #2c3e50;\r\n        margin: 0;\r\n        letter-spacing: -0.5px;\r\n        \r\n        &:hover {\r\n            color: #667eea;\r\n            transition: color 0.3s ease;\r\n        }\r\n    }\r\n}\r\n\r\n\r\n.profile-email {\r\n    font-size: 1rem;\r\n    color: #6c757d;\r\n    margin-bottom: 15px;\r\n    padding: 8px 12px;\r\n    background: #f8f9fa;\r\n    border-radius: 8px;\r\n    border-color:gray;\r\n    font-weight: 500;\r\n    \r\n    &::before {\r\n        content: '✉ ';\r\n        margin-right: 5px;\r\n    }\r\n}\r\n\r\n\r\n.profile-date {\r\n    font-size: 0.9rem;\r\n    color: #95a5a6;\r\n    margin: 0;\r\n    display: flex;\r\n    align-items: center;\r\n    \r\n    &::before {\r\n        content: '📅 ';\r\n        margin-right: 5px;\r\n    }\r\n}\r\n\r\n// Responsive Design\r\n@media (max-width: 768px) {\r\n    .profiles-container {\r\n        padding: 10px 0;\r\n    }\r\n    \r\n    .profile-card {\r\n        padding: 20px;\r\n        margin-bottom: 20px;\r\n        \r\n        .profile-header .profile-name {\r\n            font-size: 20px;\r\n        }\r\n    }\r\n    \r\n    .no-profiles {\r\n        padding: 40px 15px;\r\n        \r\n        h3 {\r\n            font-size: 1.5rem;\r\n        }\r\n        \r\n        p {\r\n            font-size: 1rem;\r\n        }\r\n    }\r\n}\r\n\r\n\r\n.profile-loading {\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;\r\n    padding: 40px;\r\n    \r\n    .spinner {\r\n        width: 40px;\r\n        height: 40px;\r\n        border: 4px solid #f3f3f3;\r\n        border-top: 4px solid #667eea;\r\n        border-radius: 50%;\r\n        animation: spin 1s linear infinite;\r\n    }\r\n}\r\n\r\n@keyframes spin {\r\n    0% { transform: rotate(0deg); }\r\n    100% { transform: rotate(360deg); }\r\n}"],"sourceRoot":""}]);
+___CSS_LOADER_EXPORT___.push([module.id, "@charset \"UTF-8\";\n.profiles-container {\n  padding: 20px 0;\n  color: black;\n  font-size: 18px;\n}\n.profiles-container .error-alert {\n  background-color: #f8d7da;\n  border: 1px solid #f5c6cb;\n  color: #721c24;\n  padding: 15px 20px;\n  border-radius: 8px;\n  margin-bottom: 20px;\n  font-size: 16px;\n}\n.profiles-container h3 {\n  font-size: 2rem;\n  margin-bottom: 15px;\n  font-weight: 600;\n}\n.profiles-container p {\n  font-size: 1rem;\n  opacity: 1;\n  margin: 0;\n}\n\n.text {\n  margin: auto;\n  margin-left: 0px;\n  margin-bottom: 50px;\n  font-weight: bold;\n}\n\n.back-btn {\n  display: inline-block;\n  font-size: 20px;\n  color: #fff;\n  background-color: #2447e7;\n  padding: 10px 18px;\n  border-radius: 15px;\n  text-decoration: none;\n  margin-top: 10px;\n  margin-left: 5px;\n}\n.back-btn:hover {\n  background-color: #3367d6;\n}\n\n.profiles-grid {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 25px;\n  padding: 30px 15px;\n  background-color: #f8f9fa;\n}\n\n.profile-card {\n  background: white;\n  border-radius: 15px;\n  padding: 25px;\n  border: 1px groove #f0f0f0;\n  box-shadow: 0 2px 4px rgba(67, 59, 59, 0.1);\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n\n.profile-header {\n  margin-bottom: 20px;\n  padding-bottom: 15px;\n  border-bottom: 2px solid #f8f9fa;\n}\n.profile-header .profile-name {\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #2c3e50;\n  margin: 0;\n  letter-spacing: -0.5px;\n  text-align: center;\n}\n\n.profile-email {\n  font-size: 25px;\n  color: #6c757d;\n  margin-bottom: 15px;\n  padding: 8px 12px;\n  background: #f8f9fa;\n  border-radius: 8px;\n  font-weight: 500;\n}\n.profile-email::before {\n  content: \"✉ \";\n  margin-right: 5px;\n}\n\n.profile-date {\n  font-size: 0.9rem;\n  color: #95a5a6;\n  margin: 0 0 20px 0;\n  display: flex;\n  align-items: center;\n}\n.profile-date::before {\n  content: \"📅 \";\n  margin-right: 5px;\n}\n\n.profile-actions {\n  display: flex;\n  gap: 10px;\n  justify-content: flex-start;\n  padding-top: 15px;\n  border-top: 1px solid #f0f0f0;\n}\n\n.btn {\n  padding: 10px 16px;\n  font-size: 16px;\n  border-radius: 6px;\n  font-weight: 500;\n  cursor: pointer;\n  border: none;\n  transition: all 0.2s ease;\n  text-decoration: none;\n  display: inline-flex;\n  justify-content: center;\n  align-items: center;\n}\n\n.btn-edit {\n  background-color: #2447e7;\n  color: #fff;\n  padding-inline-start: 1cap;\n  font-size: 18px;\n}\n.btn-edit:hover {\n  background-color: #1a35c7;\n}\n\n.btn-delete,\n.btn-back,\n.btn-secondary {\n  background-color: #dc3545;\n  color: #fff;\n}\n.btn-delete:hover,\n.btn-back:hover,\n.btn-secondary:hover {\n  background-color: #b02a37;\n}\n\n.btn-primary {\n  background-color: #2447e7;\n  color: white;\n  border: 2px solid #2447e7;\n}\n.btn-primary:hover:not(:disabled) {\n  background-color: #1a35c7;\n  border-color: #1a35c7;\n  transform: translateY(-1px);\n}\n\n.loading-container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 60px 20px;\n}\n.loading-container .custom-spinner {\n  width: 40px;\n  height: 40px;\n  border: 4px solid #f3f3f3;\n  border-top: 4px solid #2447e7;\n  border-radius: 50%;\n  animation: spin 1s linear infinite;\n}\n.loading-container .loading-text {\n  margin-left: 15px;\n  color: #2447e7;\n  font-size: 16px;\n  font-weight: 500;\n}\n\n@keyframes spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.modal-overlay {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background-color: rgba(0, 0, 0, 0.5);\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  z-index: 1000;\n}\n\n.modal {\n  background: white;\n  border-radius: 12px;\n  width: 90%;\n  max-width: 500px;\n  max-height: 90vh;\n  overflow-y: auto;\n  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);\n}\n\n.modal-header {\n  background: linear-gradient(135deg, #2447e7 0%, #1a35c7 100%);\n  color: white;\n  padding: 20px 25px;\n  border-radius: 12px 12px 0 0;\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n.modal-header .modal-title {\n  font-size: 1.25rem;\n  font-weight: 600;\n  margin: 0;\n}\n.modal-header .modal-close {\n  background: none;\n  border: none;\n  color: white;\n  font-size: 24px;\n  cursor: pointer;\n  padding: 0;\n  width: 30px;\n  height: 30px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  border-radius: 50%;\n  transition: background-color 0.2s ease;\n}\n.modal-header .modal-close:hover {\n  background-color: rgba(255, 255, 255, 0.2);\n}\n\n.modal-body {\n  padding: 25px;\n}\n\n.modal-footer {\n  padding: 20px 25px;\n  border-top: 1px solid #e9ecef;\n  display: flex;\n  justify-content: flex-end;\n  gap: 10px;\n}\n\n.form-group {\n  margin-bottom: 20px;\n}\n\n.form-label {\n  display: block;\n  font-weight: 600;\n  color: #2c3e50;\n  margin-bottom: 8px;\n  font-size: 14px;\n}\n\n.form-input {\n  width: 100%;\n  padding: 12px 15px;\n  border: 2px solid #e9ecef;\n  border-radius: 8px;\n  font-size: 16px;\n  transition: border-color 0.2s ease, box-shadow 0.2s ease;\n}\n.form-input:focus {\n  outline: none;\n  border-color: #2447e7;\n  box-shadow: 0 0 0 3px rgba(36, 71, 231, 0.1);\n}\n.form-input:invalid {\n  border-color: #dc3545;\n}\n\n.success-message {\n  background-color: #d4edda;\n  border: 1px solid #c3e6cb;\n  color: #155724;\n  padding: 12px 16px;\n  border-radius: 8px;\n  margin-bottom: 20px;\n  font-size: 16px;\n  font-weight: 500;\n  text-align: center;\n  animation: fadeIn 0.3s ease-in;\n}\n\n@keyframes fadeIn {\n  from {\n    opacity: 0;\n    transform: translateY(-10px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n@media (max-width: 1200px) {\n  .profiles-grid {\n    grid-template-columns: repeat(3, 1fr);\n  }\n  .profile-card {\n    padding: 20px;\n  }\n  .profile-actions {\n    flex-direction: column;\n    gap: 8px;\n  }\n  .btn {\n    width: 100%;\n    justify-content: center;\n  }\n  .modal {\n    width: 95%;\n    margin: 10px;\n  }\n  .modal-footer {\n    flex-direction: column;\n  }\n  .modal-footer .btn {\n    width: 100%;\n  }\n}", "",{"version":3,"sources":["webpack://./resources/sass/profilelist.scss"],"names":[],"mappings":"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","sourcesContent":["// === ProfileList Container === //\r\n.profiles-container {\r\n    padding: 20px 0;\r\n    color: black;\r\n    font-size: 18px;\r\n  \r\n    .error-alert {\r\n      background-color: #f8d7da;\r\n      border: 1px solid #f5c6cb;\r\n      color: #721c24;\r\n      padding: 15px 20px;\r\n      border-radius: 8px;\r\n      margin-bottom: 20px;\r\n      font-size: 16px;\r\n    }\r\n  \r\n    h3 {\r\n      font-size: 2rem;\r\n      margin-bottom: 15px;\r\n      font-weight: 600;\r\n    }\r\n  \r\n    p {\r\n      font-size: 1rem;\r\n      opacity: 1;\r\n      margin: 0;\r\n    }\r\n  }\r\n  \r\n  .text {\r\n    margin: auto;\r\n    margin-left: 0px;\r\n    margin-bottom: 50px;\r\n    font-weight: bold;\r\n  }\r\n  \r\n  .back-btn {\r\n    display: inline-block;\r\n    font-size: 20px;\r\n    color: #fff;\r\n    background-color: #2447e7;\r\n    padding: 10px 18px;\r\n    border-radius: 15px;\r\n    text-decoration: none;\r\n    margin-top: 10px;\r\n    margin-left: 5px;\r\n  \r\n    &:hover {\r\n      background-color: #3367d6;\r\n    }\r\n  }\r\n  \r\n  // === Profiles Grid with 4 Columns === //\r\n  .profiles-grid {\r\n    display: grid;\r\n    grid-template-columns: repeat(4, 1fr);\r\n    gap: 25px;\r\n    padding: 30px 15px;\r\n    background-color: #f8f9fa;\r\n  }\r\n  \r\n  // === Profile Card === //\r\n  .profile-card {\r\n    background: white;\r\n    border-radius: 15px;\r\n    padding: 25px;\r\n    border: 1px groove #f0f0f0;\r\n    box-shadow: 0 2px 4px rgba(67, 59, 59, 0.1);\r\n    transition: transform 0.2s ease, box-shadow 0.2s ease;\r\n  }\r\n  \r\n  .profile-header {\r\n    margin-bottom: 20px;\r\n    padding-bottom: 15px;\r\n    border-bottom: 2px solid #f8f9fa;\r\n  \r\n    .profile-name {\r\n      font-size: 1.5rem;\r\n      font-weight: 700;\r\n      color: #2c3e50;\r\n      margin: 0;\r\n      letter-spacing: -0.5px;\r\n      text-align: center;\r\n    }\r\n  }\r\n  \r\n  .profile-email {\r\n    font-size: 25px;\r\n    color: #6c757d;\r\n    margin-bottom: 15px;\r\n    padding: 8px 12px;\r\n    background: #f8f9fa;\r\n    border-radius: 8px;\r\n    font-weight: 500;\r\n  \r\n    &::before {\r\n      content: '✉ ';\r\n      margin-right: 5px;\r\n    }\r\n  }\r\n  \r\n  .profile-date {\r\n    font-size: 0.9rem;\r\n    color: #95a5a6;\r\n    margin: 0 0 20px 0;\r\n    display: flex;\r\n    align-items: center;\r\n  \r\n    &::before {\r\n      content: '📅 ';\r\n      margin-right: 5px;\r\n    }\r\n  }\r\n  \r\n  // === Profile Actions === //\r\n  .profile-actions {\r\n    display: flex;\r\n    gap: 10px;\r\n    justify-content: flex-start;\r\n    padding-top: 15px;\r\n    border-top: 1px solid #f0f0f0;\r\n  }\r\n  \r\n  .btn {\r\n    padding: 10px 16px;\r\n    font-size: 16px;\r\n    border-radius: 6px;\r\n    font-weight: 500;\r\n    cursor: pointer;\r\n    border: none;\r\n    transition: all 0.2s ease;\r\n    text-decoration: none;\r\n    display: inline-flex;\r\n    justify-content: center;\r\n    align-items: center;\r\n  }\r\n  \r\n  // === Buttons === //\r\n  .btn-edit {\r\n    background-color: #2447e7;\r\n    color: #fff;\r\n    padding-inline-start: 1cap;\r\n    font-size: 18px;\r\n  \r\n    &:hover {\r\n      background-color: #1a35c7;\r\n    }\r\n  }\r\n  \r\n  .btn-delete,\r\n  .btn-back,\r\n  .btn-secondary {\r\n    background-color: #dc3545;\r\n    color: #fff;\r\n  \r\n    &:hover {\r\n      background-color: #b02a37;\r\n    }\r\n  }\r\n  \r\n  .btn-primary {\r\n    background-color: #2447e7;\r\n    color: white;\r\n    border: 2px solid #2447e7;\r\n  \r\n    &:hover:not(:disabled) {\r\n      background-color: #1a35c7;\r\n      border-color: #1a35c7;\r\n      transform: translateY(-1px);\r\n    }\r\n  }\r\n  \r\n  // === Loading Spinner === //\r\n  .loading-container {\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;\r\n    padding: 60px 20px;\r\n  \r\n    .custom-spinner {\r\n      width: 40px;\r\n      height: 40px;\r\n      border: 4px solid #f3f3f3;\r\n      border-top: 4px solid #2447e7;\r\n      border-radius: 50%;\r\n      animation: spin 1s linear infinite;\r\n    }\r\n  \r\n    .loading-text {\r\n      margin-left: 15px;\r\n      color: #2447e7;\r\n      font-size: 16px;\r\n      font-weight: 500;\r\n    }\r\n  }\r\n  \r\n  @keyframes spin {\r\n    0% {\r\n      transform: rotate(0deg);\r\n    }\r\n    100% {\r\n      transform: rotate(360deg);\r\n    }\r\n  }\r\n  \r\n  // === Modal === //\r\n  .modal-overlay {\r\n    position: fixed;\r\n    top: 0;\r\n    left: 0;\r\n    width: 100%;\r\n    height: 100%;\r\n    background-color: rgba(0, 0, 0, 0.5);\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;\r\n    z-index: 1000;\r\n  }\r\n  \r\n  .modal {\r\n    background: white;\r\n    border-radius: 12px;\r\n    width: 90%;\r\n    max-width: 500px;\r\n    max-height: 90vh;\r\n    overflow-y: auto;\r\n    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);\r\n  }\r\n  \r\n  .modal-header {\r\n    background: linear-gradient(135deg, #2447e7 0%, #1a35c7 100%);\r\n    color: white;\r\n    padding: 20px 25px;\r\n    border-radius: 12px 12px 0 0;\r\n    display: flex;\r\n    justify-content: space-between;\r\n    align-items: center;\r\n  \r\n    .modal-title {\r\n      font-size: 1.25rem;\r\n      font-weight: 600;\r\n      margin: 0;\r\n    }\r\n  \r\n    .modal-close {\r\n      background: none;\r\n      border: none;\r\n      color: white;\r\n      font-size: 24px;\r\n      cursor: pointer;\r\n      padding: 0;\r\n      width: 30px;\r\n      height: 30px;\r\n      display: flex;\r\n      align-items: center;\r\n      justify-content: center;\r\n      border-radius: 50%;\r\n      transition: background-color 0.2s ease;\r\n  \r\n      &:hover {\r\n        background-color: rgba(255, 255, 255, 0.2);\r\n      }\r\n    }\r\n  }\r\n  \r\n  .modal-body {\r\n    padding: 25px;\r\n  }\r\n  \r\n  .modal-footer {\r\n    padding: 20px 25px;\r\n    border-top: 1px solid #e9ecef;\r\n    display: flex;\r\n    justify-content: flex-end;\r\n    gap: 10px;\r\n  }\r\n  \r\n  // === Form Inputs === //\r\n  .form-group {\r\n    margin-bottom: 20px;\r\n  }\r\n  \r\n  .form-label {\r\n    display: block;\r\n    font-weight: 600;\r\n    color: #2c3e50;\r\n    margin-bottom: 8px;\r\n    font-size: 14px;\r\n  }\r\n  \r\n  .form-input {\r\n    width: 100%;\r\n    padding: 12px 15px;\r\n    border: 2px solid #e9ecef;\r\n    border-radius: 8px;\r\n    font-size: 16px;\r\n    transition: border-color 0.2s ease, box-shadow 0.2s ease;\r\n  \r\n    &:focus {\r\n      outline: none;\r\n      border-color: #2447e7;\r\n      box-shadow: 0 0 0 3px rgba(36, 71, 231, 0.1);\r\n    }\r\n  \r\n    &:invalid {\r\n      border-color: #dc3545;\r\n    }\r\n  }\r\n  \r\n  // === Success Message === //\r\n  .success-message {\r\n    background-color: #d4edda;\r\n    border: 1px solid #c3e6cb;\r\n    color: #155724;\r\n    padding: 12px 16px;\r\n    border-radius: 8px;\r\n    margin-bottom: 20px;\r\n    font-size: 16px;\r\n    font-weight: 500;\r\n    text-align: center;\r\n    animation: fadeIn 0.3s ease-in;\r\n  }\r\n  \r\n  @keyframes fadeIn {\r\n    from {\r\n      opacity: 0;\r\n      transform: translateY(-10px);\r\n    }\r\n    to {\r\n      opacity: 1;\r\n      transform: translateY(0);\r\n    }\r\n  }\r\n  \r\n  // === Responsive Design === //\r\n  @media (max-width: 1200px) {\r\n    .profiles-grid {\r\n      grid-template-columns: repeat(3, 1fr);\r\n    }\r\n  \r\n  \r\n    .profile-card {\r\n      padding: 20px;\r\n    }\r\n  \r\n    .profile-actions {\r\n      flex-direction: column;\r\n      gap: 8px;\r\n    }\r\n  \r\n    .btn {\r\n      width: 100%;\r\n      justify-content: center;\r\n    }\r\n  \r\n    .modal {\r\n      width: 95%;\r\n      margin: 10px;\r\n    }\r\n  \r\n    .modal-footer {\r\n      flex-direction: column;\r\n  \r\n      .btn {\r\n        width: 100%;\r\n      }\r\n    }\r\n  }\r\n  "],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -58763,6 +58763,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var _sass_profilelist_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../sass/profilelist.scss */ "./resources/sass/profilelist.scss");
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var e, t, r = "function" == typeof Symbol ? Symbol : {}, n = r.iterator || "@@iterator", o = r.toStringTag || "@@toStringTag"; function i(r, n, o, i) { var c = n && n.prototype instanceof Generator ? n : Generator, u = Object.create(c.prototype); return _regeneratorDefine2(u, "_invoke", function (r, n, o) { var i, c, u, f = 0, p = o || [], y = !1, G = { p: 0, n: 0, v: e, a: d, f: d.bind(e, 4), d: function d(t, r) { return i = t, c = 0, u = e, G.n = r, a; } }; function d(r, n) { for (c = r, u = n, t = 0; !y && f && !o && t < p.length; t++) { var o, i = p[t], d = G.p, l = i[2]; r > 3 ? (o = l === n) && (u = i[(c = i[4]) ? 5 : (c = 3, 3)], i[4] = i[5] = e) : i[0] <= d && ((o = r < 2 && d < i[1]) ? (c = 0, G.v = n, G.n = i[1]) : d < l && (o = r < 3 || i[0] > n || n > l) && (i[4] = r, i[5] = n, G.n = l, c = 0)); } if (o || r > 1) return a; throw y = !0, n; } return function (o, p, l) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && d(p, l), c = p, u = l; (t = c < 2 ? e : u) || !y;) { i || (c ? c < 3 ? (c > 1 && (G.n = -1), d(c, u)) : G.n = u : G.v = u); try { if (f = 2, i) { if (c || (o = "next"), t = i[o]) { if (!(t = t.call(i, u))) throw TypeError("iterator result is not an object"); if (!t.done) return t; u = t.value, c < 2 && (c = 0); } else 1 === c && (t = i["return"]) && t.call(i), c < 2 && (u = TypeError("The iterator does not provide a '" + o + "' method"), c = 1); i = e; } else if ((t = (y = G.n < 0) ? u : r.call(n, G)) !== a) break; } catch (t) { i = e, c = 1, u = t; } finally { f = 1; } } return { value: t, done: y }; }; }(r, o, i), !0), u; } var a = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} t = Object.getPrototypeOf; var c = [][n] ? t(t([][n]())) : (_regeneratorDefine2(t = {}, n, function () { return this; }), t), u = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(c); function f(e) { return Object.setPrototypeOf ? Object.setPrototypeOf(e, GeneratorFunctionPrototype) : (e.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(e, o, "GeneratorFunction")), e.prototype = Object.create(u), e; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(u, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, o, "GeneratorFunction"), _regeneratorDefine2(u), _regeneratorDefine2(u, o, "Generator"), _regeneratorDefine2(u, n, function () { return this; }), _regeneratorDefine2(u, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: f }; })(); }
+function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); } r ? i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2)); }, _regeneratorDefine2(e, r, n, t); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
+function _asyncToGenerator(n) { return function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }; }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -58785,7 +58795,30 @@ function ProfileList() {
     _useState6 = _slicedToArray(_useState5, 2),
     loading = _useState6[0],
     setLoading = _useState6[1];
+  var _useState7 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState8 = _slicedToArray(_useState7, 2),
+    editingProfile = _useState8[0],
+    setEditingProfile = _useState8[1];
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
+      fname: '',
+      lname: '',
+      email: ''
+    }),
+    _useState0 = _slicedToArray(_useState9, 2),
+    editForm = _useState0[0],
+    setEditForm = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState10 = _slicedToArray(_useState1, 2),
+    isSubmitting = _useState10[0],
+    setIsSubmitting = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(''),
+    _useState12 = _slicedToArray(_useState11, 2),
+    editSuccessMessage = _useState12[0],
+    setEditSuccessMessage = _useState12[1];
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    fetchProfiles();
+  }, []);
+  var fetchProfiles = function fetchProfiles() {
     fetch('/api/profilelist').then(function (response) {
       return response.json();
     }).then(function (data) {
@@ -58796,24 +58829,151 @@ function ProfileList() {
       setError('Error loading profiles. Please try again later.');
       setLoading(false);
     });
-  }, []);
+  };
+  var handleEdit = function handleEdit(profile) {
+    setEditingProfile(profile);
+    setEditForm({
+      fname: profile.fname,
+      lname: profile.lname,
+      email: profile.email
+    });
+    // *** Added: Reset the success message when opening the edit modal ***
+    setEditSuccessMessage('');
+  };
+  var handleEditSubmit = /*#__PURE__*/function () {
+    var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee(e) {
+      var response, data, _t;
+      return _regenerator().w(function (_context) {
+        while (1) switch (_context.p = _context.n) {
+          case 0:
+            e.preventDefault();
+            setIsSubmitting(true);
+            setEditSuccessMessage('');
+            _context.p = 1;
+            _context.n = 2;
+            return fetch("/api/profile/".concat(editingProfile.id), {
+              method: 'PUT',
+              headers: {
+                'Content-Type': 'application/json',
+                'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
+              },
+              body: JSON.stringify(editForm)
+            });
+          case 2:
+            response = _context.v;
+            _context.n = 3;
+            return response.json();
+          case 3:
+            data = _context.v;
+            if (response.ok) {
+              // Update the profile in the local state
+              setProfiles(profiles.map(function (p) {
+                return p.id === editingProfile.id ? _objectSpread(_objectSpread({}, p), editForm) : p;
+              }));
+              setError('');
+              setEditSuccessMessage('✅ Profile updated successfully!');
+              setTimeout(function () {
+                setEditingProfile(null);
+                // *** Added: Clear success message when closing the modal ***
+                setEditSuccessMessage('');
+              }, 1500);
+            } else {
+              setError(data.message || 'Error updating profile');
+            }
+            _context.n = 5;
+            break;
+          case 4:
+            _context.p = 4;
+            _t = _context.v;
+            console.error('Error updating profile:', _t);
+            setError('Error updating profile. Please try again.');
+          case 5:
+            _context.p = 5;
+            setIsSubmitting(false);
+            return _context.f(5);
+          case 6:
+            return _context.a(2);
+        }
+      }, _callee, null, [[1, 4, 5, 6]]);
+    }));
+    return function handleEditSubmit(_x) {
+      return _ref.apply(this, arguments);
+    };
+  }();
+  var handleDelete = /*#__PURE__*/function () {
+    var _ref2 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2(profileId) {
+      var response, data, _t2;
+      return _regenerator().w(function (_context2) {
+        while (1) switch (_context2.p = _context2.n) {
+          case 0:
+            if (window.confirm('Are you sure you want to delete this profile? This action cannot be undone.')) {
+              _context2.n = 1;
+              break;
+            }
+            return _context2.a(2);
+          case 1:
+            _context2.p = 1;
+            _context2.n = 2;
+            return fetch("/api/profile/".concat(profileId), {
+              method: 'DELETE',
+              headers: {
+                'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
+              }
+            });
+          case 2:
+            response = _context2.v;
+            _context2.n = 3;
+            return response.json();
+          case 3:
+            data = _context2.v;
+            if (response.ok) {
+              // Remove the profile from local state
+              setProfiles(profiles.filter(function (p) {
+                return p.id !== profileId;
+              }));
+              setError('');
+            } else {
+              setError(data.message || 'Error deleting profile');
+            }
+            _context2.n = 5;
+            break;
+          case 4:
+            _context2.p = 4;
+            _t2 = _context2.v;
+            console.error('Error deleting profile:', _t2);
+            setError('Error deleting profile. Please try again.');
+          case 5:
+            return _context2.a(2);
+        }
+      }, _callee2, null, [[1, 4]]);
+    }));
+    return function handleDelete(_x2) {
+      return _ref2.apply(this, arguments);
+    };
+  }();
+  var handleEditFormChange = function handleEditFormChange(e) {
+    setEditForm(_objectSpread(_objectSpread({}, editForm), {}, _defineProperty({}, e.target.name, e.target.value)));
+  };
+
+  // *** Added: Handle modal close to reset success message ***
+  var handleCloseModal = function handleCloseModal() {
+    setEditingProfile(null);
+    setEditSuccessMessage('');
+  };
   if (loading) {
-    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-      className: "text-center p-5",
-      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-        className: "spinner-border text-primary",
-        role: "status",
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
-          className: "visually-hidden",
-          children: "Loading..."
-        })
-      })
+    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+      className: "loading-container",
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+        className: "custom-spinner"
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+        className: "loading-text",
+        children: "Loading..."
+      })]
     });
   }
   if (error) {
     return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-      className: "alert alert-danger",
-      role: "alert",
+      className: "error-alert",
       children: error
     });
   }
@@ -58823,17 +58983,16 @@ function ProfileList() {
       children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("h3", {
         children: "No profiles found"
       }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
-        className: "text-muted",
+        className: "no-profiles-text",
         children: "Submit a profile from the home page to see it listed here."
       })]
     });
   }
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-    className: "row profiles-container",
-    children: profiles.map(function (profile) {
-      return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-        className: "col-md-6 col-lg-4 mb-4",
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.Fragment, {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+      className: "profiles-grid",
+      children: profiles.map(function (profile) {
+        return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
           className: "profile-card",
           children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
             className: "profile-header",
@@ -58851,10 +59010,114 @@ function ProfileList() {
               month: 'long',
               day: 'numeric'
             })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+            className: "profile-actions",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("button", {
+              className: "btn btn-edit",
+              onClick: function onClick() {
+                return handleEdit(profile);
+              },
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("i", {
+                className: "fas fa-edit"
+              }), " Edit"]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("button", {
+              className: "btn btn-delete",
+              onClick: function onClick() {
+                return handleDelete(profile.id);
+              },
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("i", {
+                className: "fas fa-trash"
+              }), " Delete"]
+            })]
           })]
-        })
-      }, profile.id);
-    })
+        }, profile.id);
+      })
+    }), editingProfile && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+      className: "modal-overlay",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+        className: "modal",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+          className: "modal-header",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("h5", {
+            className: "modal-title",
+            children: "Edit Profile"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("button", {
+            type: "button",
+            className: "modal-close",
+            onClick: handleCloseModal // *** Updated: Use handleCloseModal ***
+            ,
+            children: "\xD7"
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("form", {
+          onSubmit: handleEditSubmit,
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+            className: "modal-body",
+            children: [editSuccessMessage && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+              className: "success-message",
+              children: editSuccessMessage
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+              className: "form-group",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+                htmlFor: "fname",
+                className: "form-label",
+                children: "First Name"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+                type: "text",
+                className: "form-input",
+                id: "fname",
+                name: "fname",
+                value: editForm.fname,
+                onChange: handleEditFormChange,
+                required: true
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+              className: "form-group",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+                htmlFor: "lname",
+                className: "form-label",
+                children: "Last Name"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+                type: "text",
+                className: "form-input",
+                id: "lname",
+                name: "lname",
+                value: editForm.lname,
+                onChange: handleEditFormChange,
+                required: true
+              })]
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+              className: "form-group",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
+                htmlFor: "email",
+                className: "form-label",
+                children: "Email"
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+                type: "email",
+                className: "form-input",
+                id: "email",
+                name: "email",
+                value: editForm.email,
+                onChange: handleEditFormChange,
+                required: true
+              })]
+            })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+            className: "modal-footer",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("button", {
+              type: "button",
+              className: "btn btn-secondary",
+              onClick: handleCloseModal,
+              children: "Cancel"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("button", {
+              type: "submit",
+              className: "btn btn-primary",
+              disabled: isSubmitting,
+              children: isSubmitting ? 'Saving...' : 'Save Changes'
+            })]
+          })]
+        })]
+      })
+    })]
   });
 }
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (ProfileList);
