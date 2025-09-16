@@ -11,22 +11,33 @@ function ProfileList() {
   const [editSuccessMessage, setEditSuccessMessage] = useState('');
 
   useEffect(() => {
-    fetchProfiles();
+    const path = window.location.pathname;
+    if (path === '/archived') {
+      fetch('/api/archivedprofiles')
+        .then(response => response.json())
+        .then(data => {
+          setProfiles(data);
+          setLoading(false);
+        })
+        .catch(err => {
+          console.error('Error fetching archived profiles:', err);
+          setError('Error loading archived profiles. Please try again later.');
+          setLoading(false);
+        });
+    } else {
+      fetch('/api/profilelist')
+        .then(response => response.json())
+        .then(data => {
+          setProfiles(data);
+          setLoading(false);
+        })
+        .catch(err => {
+          console.error('Error fetching profiles:', err);
+          setError('Error loading profiles. Please try again later.');
+          setLoading(false);
+        });
+    }
   }, []);
-
-  const fetchProfiles = () => {
-    fetch('/api/profilelist')
-      .then(response => response.json())
-      .then(data => {
-        setProfiles(data);
-        setLoading(false);
-      })
-      .catch(err => {
-        console.error('Error fetching profiles:', err);
-        setError('Error loading profiles. Please try again later.');
-        setLoading(false);
-      });
-  };
 
   const handleEdit = (profile) => {
     setEditingProfile(profile);
@@ -84,7 +95,6 @@ function ProfileList() {
     if (!window.confirm('Are you sure you want to delete this profile? This action cannot be undone.')) {
       return;
     }
-
     try {
       const response = await fetch(`/api/profile/${profileId}`, {
         method: 'DELETE',
@@ -92,19 +102,14 @@ function ProfileList() {
           'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
         }
       });
-
-      const data = await response.json();
-
       if (response.ok) {
-        // Remove the profile from local state
-        setProfiles(profiles.filter(p => p.id !== profileId));
-        setError('');
+        // Refetch profiles to update UI
+        window.location.reload();
       } else {
-        setError(data.message || 'Error deleting profile');
+        setError('Error archiving profile.');
       }
     } catch (err) {
-      console.error('Error deleting profile:', err);
-      setError('Error deleting profile. Please try again.');
+      setError('Error archiving profile.');
     }
   };
 
@@ -138,7 +143,38 @@ function ProfileList() {
     );
   }
 
-  if (profiles.length === 0) {
+  // Split profiles into active and archived
+  const activeProfiles = profiles.filter(p => !p.deleted_at);
+  const archivedProfiles = profiles.filter(p => p.deleted_at);
+
+  // Determine which view to show based on location.pathname
+  const path = window.location.pathname;
+
+  if (path === '/archived') {
+    // Archived view
+    const ArchivedProfiles = require('./ArchivedProfiles').default;
+    const handleRestore = async (profileId) => {
+      try {
+        const response = await fetch(`/api/profile/${profileId}/restore`, {
+          method: 'PUT',
+          headers: {
+            'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content')
+          }
+        });
+        if (response.ok) {
+          window.location.reload();
+        } else {
+          setError('Error restoring profile.');
+        }
+      } catch (err) {
+        setError('Error restoring profile.');
+      }
+    };
+    return <ArchivedProfiles profiles={archivedProfiles} onRestore={handleRestore} />;
+  }
+
+  // View Profiles (default)
+  if (activeProfiles.length === 0) {
     return (
       <div className="no-profiles">
         <h3>No profiles found</h3>
@@ -152,7 +188,7 @@ function ProfileList() {
   return (
     <>
       <div className="profiles-grid">
-        {profiles.map(profile => (
+        {activeProfiles.map(profile => (
           <div key={profile.id} className="profile-card">
             <div className="profile-header">
               <h3 className="profile-name">{profile.fname} {profile.lname}</h3>
@@ -192,7 +228,7 @@ function ProfileList() {
               <button 
                 type="button" 
                 className="modal-close" 
-                onClick={handleCloseModal} // *** Updated: Use handleCloseModal ***
+                onClick={handleCloseModal}
               >
                 ×
               </button>

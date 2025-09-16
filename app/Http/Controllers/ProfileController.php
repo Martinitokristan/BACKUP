@@ -40,8 +40,25 @@ class ProfileController extends Controller
      */
     public function index()
     {
-        $profiles = Profile::all();
+        $profiles = Profile::whereNull('deleted_at')->get();
         return response()->json($profiles);
+    }
+
+
+    /**
+     * Restore a soft deleted profile
+     */
+    public function restore($id)
+    {
+        $profile = Profile::withTrashed()->find($id);
+        if (!$profile) {
+            return response()->json(['message' => 'Profile not found'], 404);
+        }
+        $profile->restore();
+        return response()->json([
+            'message' => 'Profile restored successfully',
+            'profile' => $profile
+        ], 200);
     }
 
     /**
@@ -86,15 +103,22 @@ class ProfileController extends Controller
     public function destroy($id)
     {
         $profile = Profile::find($id);
-        
         if (!$profile) {
             return response()->json(['message' => 'Profile not found'], 404);
         }
-
-        $profile->delete();
-
+        $profile->deleted_at = now();
+        $profile->save();
         return response()->json([
-            'message' => 'Profile deleted successfully'
+            'message' => 'Profile archived (soft deleted) successfully',
+            'deleted_at' => $profile->deleted_at
         ], 200);
+    }
+    /**
+     * Get archived (soft deleted) profiles
+     */
+    public function archivedProfiles()
+    {
+        $profiles = Profile::onlyTrashed()->get();
+        return response()->json($profiles);
     }
 }

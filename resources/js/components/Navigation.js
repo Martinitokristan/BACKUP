@@ -31,6 +31,16 @@ const Navigation = () => {
                     >
                         View Profiles
                     </button>
+                        <button
+                            onClick={() => navigate('/archived')}
+                            className={`navigation__button ${
+                                location.pathname === '/archived'
+                                    ? 'navigation__button--active'
+                                    : 'navigation__button--inactive'
+                            }`}
+                        >
+                            Archived
+                        </button>
                 </div>
             </div>
         </nav>
